@@ -4,6 +4,13 @@ One egg becomes a cloud on buttered toast.
 The whipped white holds the glossy yolk.
 Steam rises above the crisp golden toast.
 The picture ships beside this program.
+One plate carries the whole breakfast.
+Golden edges frame the soft white cloud.
+The yolk sits glossy at the center.
+Morning light makes the toast glow.
+No extra dish crowds the small scene.
+The copy step keeps bytes unchanged.
+A mounted output folder receives the file.
 Nothing is fetched from any network here.
 The same bytes come out on every run.
 """
